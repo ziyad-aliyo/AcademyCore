@@ -1,0 +1,6 @@
+@AcademyCore.API_HostAddress = http://localhost:5104
+
+GET {{AcademyCore.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
